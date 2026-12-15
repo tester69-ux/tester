@@ -325,16 +325,17 @@ require([
         </div>
         
 <div data-block="minicart" class="minicart-wrapper cart-design-1">
+	<img src="/tester/svgs/parcel.png">
     <a class="action showcart" href="https://wizardsports.com/checkout/cart/" data-bind="scope: 'minicart_content'">
        <i class="fa-solid fa-bag-shopping" style="color: rgb(153, 59, 59);"></i>
-        <span class="text">Cart</span>
+        <span class="text"></span>
         <span class="counter qty empty" data-bind="css: { empty: !!getCartParam('summary_count') == false }, blockLoader: isLoading">
             <span class="counter-number">
             <!-- ko if: getCartParam('summary_count') --><!-- /ko -->
             <!-- ko ifnot: getCartParam('summary_count') -->0<!-- /ko -->
             </span>
             <span class="counter-label">
-                <!-- ko i18n: 'items' --><span>items</span><!-- /ko -->
+                <!-- ko i18n: 'items' --><span></span><!-- /ko -->
             </span>
         </span>
     </a>
