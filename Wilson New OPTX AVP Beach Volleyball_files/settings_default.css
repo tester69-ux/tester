@@ -1,0 +1,107 @@
+/**
+ * WARNING: Do not change this file. Your changes will be lost.
+ * 2026-04-24 19:23:28 */
+body.boxed {
+}
+@media (min-width: 768px) {
+    .page-layout-1column .product-info-main, .page-layout-2columns-left .product-info-main, .page-layout-2columns-right .product-info-main, .page-layout-3columns .product-info-main,.page-product-downloadable .product-options-bottom {
+        width: 49%;
+    }
+    .page-layout-1column .product.media, .page-layout-2columns-left .product.media, .page-layout-2columns-right .product.media, .page-layout-3columns .product.media,.page-product-downloadable .product-options-wrapper {
+        width: 49%;
+    }
+
+    .page-layout-1column .column.main > .custom-block ~ .product-info-main, .page-layout-2columns-left .column.main > .custom-block ~ .product-info-main, .page-layout-2columns-right .column.main > .custom-block ~ .product-info-main, .page-layout-3columns .column.main > .custom-block ~ .product-info-main {
+        width: 36.75%;
+    }
+    .page-layout-1column .column.main > .custom-block ~ .product.media, .page-layout-2columns-left .column.main > .custom-block ~ .product.media, .page-layout-2columns-right .column.main > .custom-block ~ .product.media, .page-layout-3columns .column.main > .custom-block ~ .product.media {
+        width: 36.75%;
+    }
+}
+
+.campus_list {
+    border: 1px solid #e4e4e4;
+    box-shadow: 0 0 8px #e4e4e4;
+    margin: 20px 0;
+    padding: 29px;
+}
+@media (min-width: 992px) {
+    .campus_list {
+        float: left;
+        margin: 1%;
+        min-height: 450px;
+        padding: 29px;
+        width: 31.33%;
+    }
+}
+.block-search input {
+    border-radius: 30px;
+    border: 1px solid;
+    border-color: #bebebe;
+}
+.page-footer .block-title {
+    border: none;
+    color: #ff8184;
+    padding-bottom: 0;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.page-footer .block.newsletter .action.subscribe {
+    background-color: transparent;
+    border: 0;
+    color: #2d2d2d;
+}
+.page-footer a:hover {
+    color: #ddd;
+}
+.page-footer .footer-bottom .footer-logo-img img {
+    max-height: 145px;
+}
+.page-footer .footer-bottom .et-follow-label {
+    color: #636363;
+}
+.page-footer .footer-bottom .et-follow-buttons {
+    display: inline-block;
+    margin-left: 10px;
+}
+.page-footer .footer-bottom .et-follow-buttons.buttons-size-normal a {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    line-height: 30px;
+    text-align: center;
+    margin: 0 2px;
+}
+.page-footer .footer-bottom .et-follow-buttons.buttons-size-normal a.follow-facebook {
+    background: #3b5998;
+}
+.page-footer .footer-bottom .et-follow-buttons.buttons-size-normal a.follow-twitter {
+    background: #55acee;
+}
+.page-footer .footer-bottom .et-follow-buttons.buttons-size-normal a.follow-instagram {
+    background: #3d739c;
+}
+.page-footer .footer-bottom .newsletter-trigger {
+    color: #262626;
+    background: #ddab1b;
+    width: 260px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 15px 0 15px 8px;
+    padding: 0 10px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 4px;
+    transition: all .2s ease-in;
+}
+.page-footer .footer-bottom .newsletter-trigger i {
+    display: none;
+}
+.page-footer .footer-bottom .newsletter-trigger:hover {
+    background: #fff;
+    color: #000;
+}
